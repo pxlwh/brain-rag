@@ -1,0 +1,33 @@
+[project]
+name = "brain-rag"
+version = "0.1.0"
+description = "Hybrid semantic + keyword RAG over a markdown corpus, reranked and MCP-served."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "pxlwh" }]
+dependencies = [
+    "fastembed>=0.3",
+    "sqlite-vec>=0.1",
+    "pyyaml>=6",
+    "mcp>=1.0",
+    "anthropic>=0.40",
+]
+
+[project.urls]
+Homepage = "https://github.com/pxlwh/brain-rag"
+
+[project.scripts]
+brain-engine = "brain_rag.engine:main"
+brain-search = "brain_rag.client:main"
+brain-query = "brain_rag.query:main"
+brain-diff = "brain_rag.diff:main"
+brain-status = "brain_rag.status:main"
+brain-mcp = "brain_rag.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

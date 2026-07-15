@@ -1,0 +1,3 @@
+{"query": "how do backups work", "expect": ["backup.md"]}
+{"query": "what port does the app server use", "expect": ["networking.md"]}
+{"query": "zfs vs btrfs decision", "expect": ["backup.md"]}
